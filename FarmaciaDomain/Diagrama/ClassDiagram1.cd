@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="FarmaciaDomain.Categoria">
+    <Position X="3.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Categoria.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FarmaciaDomain.Medicamento">
+    <Position X="3.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAAAQAAAAAgAAIAAAAAAAAAAAAAAAAAAIAAAA=</HashCode>
+      <FileName>Medicamento.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FarmaciaDomain.Fornecedor">
+    <Position X="3.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAgAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Fornecedor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FarmaciaDomain.Lote">
+    <Position X="3.5" Y="6.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAEAAAAAAAAAAQAAAAAAAAAAAAAQAQAAAAk=</HashCode>
+      <FileName>Lote.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FarmaciaDomain.Venda">
+    <Position X="1.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAQAAAAAAAAEBAAAAACAAAAAAAAAAA=</HashCode>
+      <FileName>Venda.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FarmaciaDomain.VendaItem">
+    <Position X="1.5" Y="10" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQQAAAAAEg=</HashCode>
+      <FileName>VendaItem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FarmaciaDomain.BaseEntity">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACCQAAAAAAQAAAgAAAAAAAAAAAAAAAAAAACAAAAAAg=</HashCode>
+      <FileName>BaseEntity.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Categoria" />
+      <Property Name="Fornecedor" />
+      <Property Name="Medicamento" />
+      <Property Name="Lote" />
+      <Property Name="Venda" />
+      <Property Name="VendaItem" />
+    </ShowAsAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
