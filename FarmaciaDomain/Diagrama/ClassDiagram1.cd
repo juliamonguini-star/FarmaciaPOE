@@ -29,33 +29,25 @@
     </TypeIdentifier>
   </Class>
   <Class Name="FarmaciaDomain.Venda">
-    <Position X="1.5" Y="7.75" Width="1.5" />
+    <Position X="0.75" Y="2.25" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAIAQAAAAAAAAEBAAAAACAAAAAAAAAAA=</HashCode>
       <FileName>Venda.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="FarmaciaDomain.VendaItem">
-    <Position X="1.5" Y="10" Width="1.5" />
+    <Position X="0.75" Y="4.75" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQQAAAAAEg=</HashCode>
       <FileName>VendaItem.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="FarmaciaDomain.BaseEntity">
+  <Class Name="FarmaciaDomain.Base.BaseEntity" Collapsed="true">
     <Position X="0.5" Y="0.5" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AACCQAAAAAAQAAAgAAAAAAAAAAAAAAAAAAACAAAAAAg=</HashCode>
-      <FileName>BaseEntity.cs</FileName>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Base\BaseEntity.cs</FileName>
     </TypeIdentifier>
-    <ShowAsAssociation>
-      <Property Name="Categoria" />
-      <Property Name="Fornecedor" />
-      <Property Name="Medicamento" />
-      <Property Name="Lote" />
-      <Property Name="Venda" />
-      <Property Name="VendaItem" />
-    </ShowAsAssociation>
   </Class>
   <Font Name="Segoe UI" Size="9" />
 </ClassDiagram>

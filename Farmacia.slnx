@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="FarmaciaApp/FarmaciaApp.csproj" Id="03a8f499-2de6-4bec-9398-7f6e0663065f" />
   <Project Path="FarmaciaDomain/FarmaciaDomain.csproj" />
+  <Project Path="FarmaciaRepository/FarmaciaRepository.csproj" Id="3ba547d2-da33-4ace-b41c-ef888c44249c" />
+  <Project Path="FarmaciaService/FarmaciaService.csproj" Id="22630292-d11b-44e1-8582-75828c2e1ffe" />
 </Solution>

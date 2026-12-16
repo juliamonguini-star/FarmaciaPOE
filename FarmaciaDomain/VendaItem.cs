@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using FarmaciaDomain.Base;
+﻿using FarmaciaDomain.Base;
 
 namespace FarmaciaDomain
 {
@@ -11,6 +7,8 @@ namespace FarmaciaDomain
         public int Quantidade { get; set; }
         public decimal PrecoUnitario { get; set; }
         public decimal Desconto { get; set; }
-        public Lote LoteVendaItem { get; set; }
+        public Lote LoteVendaItem { get; set; } = null!;
+
+       
     }
 }
